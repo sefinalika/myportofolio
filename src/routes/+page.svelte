@@ -1,6 +1,7 @@
 <script lang="ts">
   import { onMount } from "svelte";
   import { gsap } from "gsap";
+  import { asset } from '$app/paths';
   import {
     Mail,
     Code2,
@@ -234,7 +235,7 @@
 
         <div class="developer-illustration">
           <img
-            src="/images/programmer 1.png"
+            src={asset('images/programmer 1.png')}
             alt="Ilustrasi programmer wanita berhijab"
             class="hero-image"
           />
@@ -429,14 +430,14 @@
         {/if}
       </div>
 
-      <a
-        href="/documents/sefina-cv.pdf"
-        class="resume-button"
-        download="Sefina-Lika-Shalia-CV.pdf"
-      >
-        <FileText size={17} />
-        Resume PDF
-      </a>
+    <a
+  href={asset('documents/sefina-cv.pdf')}
+  class="resume-button"
+  download="Sefina-Lika-Shalia-CV.pdf"
+>
+  <FileText size={17} />
+  Resume PDF
+</a>
     </div>
   </section>
 
@@ -467,7 +468,7 @@
 
         <div class="project-preview">
           <img
-            src="/images/nusantara web.png"
+            src={asset('images/sibakathebat.png')}
             alt="Nusantara website project preview"
           />
         </div>
@@ -508,7 +509,7 @@
 
         <div class="project-preview">
           <img
-            src="/images/appTicketing.png"
+            src={asset('images/appTicketing.png')}
             alt="Attendance website project preview"
           />
         </div>
@@ -522,11 +523,11 @@
             frameworks, with Dart and PHP as its programming languages.
           </p>
 
-          <div class="project-tags">
+          <!-- <div class="project-tags">
             <span>Web Development</span>
             <span>PHP</span>
             <span>Database</span>
-          </div>
+          </div> -->
         </div>
       </article>
 
@@ -536,7 +537,7 @@
 
         <div class="project-preview">
           <img
-            src="/images/ecommerce.png"
+            src={asset('images/ecommerce.png')}
             alt="ecommerce application project preview"
           />
         </div>
@@ -569,7 +570,7 @@
 
           <div class="project-preview">
             <img
-              src="/images/pengaduan web.png"
+              src={asset('images/pengaduan web.png')}
               alt="pengaduan application project preview"
             />
           </div>
@@ -595,7 +596,7 @@
           <div class="project-number">5</div>
 
           <div class="project-preview">
-            <img src="/images/sigapp.png" alt="sigap website project preview" />
+            <img src={asset('images/sigapp.png')} alt="sigap website project preview" />
           </div>
 
           <div class="project-info">
@@ -618,7 +619,7 @@
 
           <div class="project-preview">
             <img
-              src="/images/superprof.png"
+              src={asset('images/superprof.png')}
               alt="super application project preview"
             />
           </div>
@@ -644,7 +645,7 @@
 
           <div class="project-preview">
             <img
-              src="/images/kliknclean.png"
+              src={asset('images/kliknclean.png')}
               alt="kebersihan application project preview"
             />
           </div>
@@ -671,7 +672,7 @@
 
           <div class="project-preview">
             <img
-              src="/images/gokang.png"
+              src={asset('images/gokang.png')}
               alt="gokang application project preview"
             />
           </div>
@@ -697,7 +698,7 @@
 
           <div class="project-preview">
             <img
-              src="/images/koobits.jpg"
+              src={asset('images/koobits.jpg')}
               alt="koobits application project preview"
             />
           </div>
