@@ -430,7 +430,7 @@
       </div>
 
       <a
-        href="/documents/Sefina-CV.pdf"
+        href="/documents/sefina-cv.pdf"
         class="resume-button"
         download="Sefina-Lika-Shalia-CV.pdf"
       >
@@ -491,7 +491,7 @@
 
           <div class="project-buttons">
             <a
-              href=""
+              href="https://github.com/sefinalika/SiBakatHebat.git"
               target="_blank"
               rel="noopener noreferrer"
               class="project-button"
